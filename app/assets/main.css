@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+
+* {
+    font-family: Prompt;
+    font-size: 13pt;
+}
