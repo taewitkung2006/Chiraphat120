@@ -51,7 +51,7 @@ async function deleteUser() {
     if(confirm.value != "ลบ" && confirm.value.tolocalLowerCase() != "delete")
         return
     const response = await $fetch('/api/users', {
-        method: 'PUT',
+        method: 'DELETE',
         body: {
             userId: props.userId
         }
